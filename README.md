@@ -1,207 +1,204 @@
-<!-- Profile README for github.com/pimcabanlit · lives in the pimcabanlit/pimcabanlit repo -->
+<!--
+  Profile README for github.com/pimcabanlit, styled after pim-cabanlit.vercel.app.
+  Images live in assets/ in two versions: *-dark.svg (night, the site's default) and
+  *-light.svg (paper). Rebuild them with: python tools/build_assets.py
+-->
 
-<!-- ─────────────────────────────  BANNER  ───────────────────────────── -->
-<a href="https://github.com/pimcabanlit">
-  <img src="./assets/banner.svg" width="100%" alt="Pim Cabanlit · Trustworthy AI · Multi-agent systems · Philippines · Models write, code checks, people approve" />
+<a href="https://pim-cabanlit.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/hero-dark.svg" />
+    <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/hero-light.svg" width="100%" alt="Pim Cabanlit. I work with data and AI to solve problems and build useful things. Grand Prize, Inside the Game Hackathon, Microsoft × Premier League." />
+  </picture>
 </a>
 
-<!-- ─────────────────────────  TYPING TAGLINE  ───────────────────────── -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=2BB3A3&center=true&vCenter=true&width=820&height=50&lines=Grand+Prize+%C2%B7+Inside+the+Game+Hackathon+%C2%B7+Microsoft+%C3%97+Premier+League;Models+write.+Code+checks.+People+approve.;Multi-agent+systems+on+Azure%2C+Firebase+and+Claude;Building+from+the+Philippines" alt="Rotating tagline" />
-</div>
-
-<!-- ─────────────────────────────  BADGES  ───────────────────────────── -->
-<div align="center">
-  <a href="https://techcommunity.microsoft.com/blog/azure-events/announcing-the-inside-the-game-developer-hackathon-winners/4574639"><img src="https://img.shields.io/badge/%F0%9F%8F%86%20GRAND%20PRIZE-Inside%20the%20Game%20Hackathon-F2A93B?style=for-the-badge&labelColor=12151C" alt="Grand Prize, Inside the Game Hackathon" /></a>
-  <img src="https://komarev.com/ghpvc/?username=pimcabanlit&label=PROFILE+VIEWS&color=2BB3A3&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/pimcabanlit?label=FOLLOWERS&style=for-the-badge&color=4C8DF6&labelColor=12151C" alt="Followers" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/band-dark.svg" />
+  <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/band-light.svg" width="100%" alt="Things I’m building ✳ Things I’m learning ✳ Ideas I’m still figuring out" />
+</picture>
 
 <p align="center">
-  <sub><a href="#about"><b>About</b></a> &nbsp;·&nbsp; <a href="#featured"><b>Featured Build</b></a> &nbsp;·&nbsp; <a href="#builds"><b>More Builds</b></a> &nbsp;·&nbsp; <a href="#stack"><b>Stack</b></a> &nbsp;·&nbsp; <a href="#stats"><b>Stats</b></a></sub>
+  <sub><a href="#about">About</a> &nbsp;/&nbsp; <a href="#featured">Featured build</a> &nbsp;/&nbsp; <a href="#builds">More builds</a> &nbsp;/&nbsp; <a href="#notes">Notes</a> &nbsp;/&nbsp; <a href="#stack">Stack</a> &nbsp;/&nbsp; <a href="#elsewhere">Elsewhere</a></sub>
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<br/>
 
-<!-- ─────────────────────────────  ABOUT  ────────────────────────────── -->
+<!-- ─────────────────────────────  (01) ABOUT  ───────────────────────────── -->
 <div id="about"></div>
+<a href="https://pim-cabanlit.vercel.app/about">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-about-dark.svg" />
+    <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-about-light.svg" width="100%" alt="About (01)" />
+  </picture>
+</a>
 
-<h2 align="center">About Me</h2>
+### I’m Pim. I’m curious about how things work, especially where data, technology and people meet.
 
-```yaml
-name:      Pim Cabanlit
-based:     Philippines
-builds:    multi-agent systems where code checks what the model says
-latest:    Grand Prize, First Place · Inside the Game: Developer Hackathon
-           (Microsoft × Premier League, winners announced at Microsoft Ignite 2026)
-building:  Kako · a household financial planner that remembers why
-rule:      the model writes · code checks every number · a person approves
-```
+I usually learn by trying things, building them, and writing down what I find. I work across AI, data and analytics, after starting out in accounting and moving through consulting. Most of that work is the same job in different clothes: take a messy problem, make sense of it, and turn it into something practical.
 
-I like AI features that can show their work. Every project below has the same shape: a model drafts,
-plain deterministic code recomputes the facts, and a person signs off before anything reaches a user.
+- **Start with the problem.** Before the technology, before the output.
+- **Keep it practical.** Technology that solves a real problem, and that people can actually use.
+- **Let the model write the words and the code check the numbers.** Every build below works this way.
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<br/>
 
-<!-- ─────────────────────────  FEATURED BUILD  ───────────────────────── -->
+<!-- ─────────────────────────  (02) FEATURED BUILD  ───────────────────────── -->
 <div id="featured"></div>
+<a href="https://pim-cabanlit.vercel.app/projects/pitch-ledger">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-featured-dark.svg" />
+    <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-featured-light.svg" width="100%" alt="Featured build (02). Read the write-up." />
+  </picture>
+</a>
 
-<h2 align="center">Featured Build</h2>
+### [Pitch Ledger](https://github.com/pimcabanlit/pitch-ledger)
+
+**Grand Prize, First Place** · [Inside the Game: Developer Hackathon](https://techcommunity.microsoft.com/blog/azure-events/announcing-the-inside-the-game-developer-hackathon-winners/4574639), presented by Microsoft and the Premier League
+
+A multi-agent system on Azure that turns football match events into audited, personalized insights, where a model writes the words and code checks every number. An Explainer agent drafts each insight, and an Auditor agent checks every figure in it and can send it back or block it before anyone sees it.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/pitch-ledger-flow-dark.svg" />
+  <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/pitch-ledger-flow-light.svg" width="100%" alt="How Pitch Ledger works: match events, stats engine, Explainer agent, Auditor agent, producer, ledger. The Auditor sends a draft back when a figure is wrong." />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/pitch-ledger-numbers-dark.svg" />
+  <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/pitch-ledger-numbers-light.svg" width="100%" alt="In the demo match: 54 moments flagged, 17 aired after audit and producer approval, about US$0.07 of model cost for the whole match, and 1 of 1 planted false stats caught by the Auditor." />
+</picture>
+
+- **Synthetic matches** between six fictional clubs, with 1 Hz tracking for all 22 players, and planted scenarios (a late collapse, a switch to a high press) so I know in advance what the system *should* notice.
+- **Five agents** on Microsoft Agent Framework and Foundry. They get numbers from read-only stats tools over MCP, never from memory, and write for five audience modes in English, Spanish and Filipino.
+- **The insight ledger** stores every insight, audit, approval and overlay as a record.
+- **Keyless on Azure**: Container Apps with one managed identity and no stored secrets, scaling to zero when idle.
+
+[**Try the Studio**](https://pitch-ledger-studio.wonderfulglacier-20c22b76.eastus.azurecontainerapps.io/) &nbsp;/&nbsp; [**Read the code**](https://github.com/pimcabanlit/pitch-ledger) &nbsp;/&nbsp; [**Read the write-up**](https://pim-cabanlit.vercel.app/projects/pitch-ledger) &nbsp;/&nbsp; [**What building it taught me**](https://pim-cabanlit.vercel.app/notes/the-best-era-to-be-a-builder)
+
+<sub>Python · Microsoft Foundry · Agent Framework · Azure Event Hubs · Azure Data Explorer · Container Apps · MCP · Next.js</sub>
+
+<br/>
+
+<!-- ──────────────────────────  (03) MORE BUILDS  ─────────────────────────── -->
+<div id="builds"></div>
+<a href="https://pim-cabanlit.vercel.app/projects">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-builds-dark.svg" />
+    <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-builds-light.svg" width="100%" alt="More builds (03). All projects." />
+  </picture>
+</a>
 
 <table>
   <tr>
-    <td>
-      <h3 align="center">🏆 <a href="https://github.com/pimcabanlit/pitch-ledger">Pitch Ledger</a></h3>
-      <p align="center">
-        <b>Grand Prize, First Place</b> · <a href="https://techcommunity.microsoft.com/blog/azure-events/announcing-the-inside-the-game-developer-hackathon-winners/4574639">Inside the Game: Developer Hackathon</a>, presented by Microsoft and the Premier League
-      </p>
-      <p align="center">
-        <i>Audited match intelligence. AI tells the football story; plain code computes every number,<br/>and an Auditor agent checks the story against those numbers before anything airs.</i>
-      </p>
-      <img src="./assets/pitch-ledger-flow.svg" width="100%" alt="How Pitch Ledger works: match events, stats engine, Explainer agent, Auditor agent, producer, ledger" />
-      <table align="center">
-        <tr>
-          <td align="center" width="25%"><h2>54</h2><sub>moments flagged in the demo match</sub></td>
-          <td align="center" width="25%"><h2>17</h2><sub>aired after audit and producer approval</sub></td>
-          <td align="center" width="25%"><h2>~$0.07</h2><sub>model cost for the whole match</sub></td>
-          <td align="center" width="25%"><h2>1 / 1</h2><sub>planted false stat caught by the Auditor</sub></td>
-        </tr>
-      </table>
-      <ul>
-        <li><b>Match Lab</b> simulates full matches between six fictional clubs, about 125,000 events and tracking rows each, with planted scenarios (a late collapse, a switch to a high press) that the engine has to find.</li>
-        <li><b>Five agents</b> on Microsoft Agent Framework and Foundry. The Explainer drafts, the Auditor recomputes every figure through a read-only MCP stats server, and the Personalizer and Translator write five audience modes in English, Spanish and Filipino.</li>
-        <li><b>Studio</b> (Next.js): a match centre that replays the game on a 2D pitch with broadcast captions, and a producer console to approve or block each insight.</li>
-        <li><b>Keyless on Azure</b>: Container Apps with one managed identity and no stored secrets, scaling to zero when idle.</li>
-      </ul>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Microsoft%20Foundry-0078D4?style=flat-square&logoColor=white" alt="Microsoft Foundry" />
-        <img src="https://img.shields.io/badge/Agent%20Framework-5C2D91?style=flat-square&logoColor=white" alt="Microsoft Agent Framework" />
-        <img src="https://img.shields.io/badge/Event%20Hubs-0078D4?style=flat-square&logoColor=white" alt="Azure Event Hubs" />
-        <img src="https://img.shields.io/badge/Data%20Explorer-0078D4?style=flat-square&logoColor=white" alt="Azure Data Explorer" />
-        <img src="https://img.shields.io/badge/Container%20Apps-0078D4?style=flat-square&logoColor=white" alt="Azure Container Apps" />
-        <img src="https://img.shields.io/badge/MCP-12151C?style=flat-square&logoColor=white" alt="MCP" />
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      </p>
-      <p align="center">
-        <a href="https://github.com/pimcabanlit/pitch-ledger"><b>View the code</b></a> &nbsp;·&nbsp;
-        <a href="https://techcommunity.microsoft.com/blog/azure-events/announcing-the-inside-the-game-developer-hackathon-winners/4574639"><b>Read the winners announcement</b></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<!-- ──────────────────────────  MORE BUILDS  ─────────────────────────── -->
-<div id="builds"></div>
-
-<h2 align="center">More Builds</h2>
-
-<table align="center">
-  <tr>
     <td valign="top" width="50%">
-      🌀 <a href="https://github.com/pimcabanlit/babala"><b>Babala</b></a> &nbsp;<sub>#BuildHybridAI 2026</sub><br/>
-      Typhoon alerts that still work when the signal drops. Gemini Nano drafts on the laptop, a TypeScript checker compares every figure with the official bulletin, an officer approves, and residents open the alert offline.
-      <a href="https://babala-hybrid.web.app">Live</a> · <a href="https://youtu.be/bqo5J4z8dFM">Demo video</a><br/>
-      <sub>TypeScript · Firebase AI Logic · Gemini Nano · Firestore · PWA</sub>
+      <sub>IN PROGRESS</sub><br/>
+      <a href="https://pim-cabanlit.vercel.app/projects/the-t3-project"><b>The T3 Project</b></a><br/>
+      A personal training app that brings together my Garmin runs, training plan, nutrition targets and recovery, with an AI coach that can read all of it.
     </td>
     <td valign="top" width="50%">
-      📊 <a href="https://github.com/pimcabanlit/flowscore"><b>FlowScore AI</b></a> &nbsp;<sub>Research</sub><br/>
-      Does bank transaction data predict loan default better than application data? On the public Berka dataset, transaction features beat application features by +0.16 to +0.23 AUROC across three model types, with leakage checks and bootstrap intervals.<br/>
-      <sub>Python · CatBoost · FastAPI · Postgres</sub>
+      <sub>#BUILDHYBRIDAI 2026</sub><br/>
+      <a href="https://github.com/pimcabanlit/babala"><b>Babala</b></a><br/>
+      Typhoon alerts that still work when the signal drops. Gemini Nano drafts on the laptop, code checks every figure against the official bulletin, an officer approves, and residents open the alert offline.
+      <a href="https://babala-hybrid.web.app">Live</a> / <a href="https://youtu.be/bqo5J4z8dFM">Demo video</a>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
-      🏢 <a href="https://github.com/pimcabanlit/ph-reit-analyzer"><b>PH REIT Analyst</b></a> &nbsp;<sub>Claude skill</sub><br/>
-      Reads a Philippine REIT's 17-Q or 700-page 17-A and answers one question: is the dividend backed by real cash? Scripts do the math, every number has a page citation, and evals check the results.<br/>
-      <sub>Python · Claude Skills · PDF extraction · Evals</sub>
+      <sub>RESEARCH</sub><br/>
+      <a href="https://github.com/pimcabanlit/flowscore"><b>FlowScore AI</b></a><br/>
+      Does bank transaction data predict loan default better than application data? On the public Berka dataset, transaction features beat application features by +0.16 to +0.23 AUROC across three model types.
     </td>
     <td valign="top" width="50%">
-      🏠 <a href="https://github.com/pimcabanlit/kako"><b>Kako</b></a> &nbsp;<sub>In development · ContextCon 2026</sub><br/>
-      A household financial planner that remembers what your family decided and why, so it can explain what to do now and how that differs from before.<br/>
-      <sub>Python</sub>
+      <sub>CLAUDE SKILL</sub><br/>
+      <a href="https://github.com/pimcabanlit/ph-reit-analyzer"><b>PH REIT Analyst</b></a><br/>
+      Reads a Philippine REIT's 17-Q or 700-page 17-A and answers one question: is the dividend backed by real cash? Scripts do the math, and every number has a page citation.
     </td>
   </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<sub>Also in progress: <a href="https://github.com/pimcabanlit/kako">Kako</a>, a household financial planner that remembers what your family decided and why.</sub>
 
-<!-- ───────────────────────────  TECH STACK  ─────────────────────────── -->
+<br/>
+
+<!-- ─────────────────────────────  (04) NOTES  ───────────────────────────── -->
+<div id="notes"></div>
+<a href="https://pim-cabanlit.vercel.app/notes">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-notes-dark.svg" />
+    <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-notes-light.svg" width="100%" alt="Notes (04). The notebook." />
+  </picture>
+</a>
+
+<table>
+  <tr>
+    <td valign="top" width="120"><sub>18 NOV 2026</sub></td>
+    <td><a href="https://pim-cabanlit.vercel.app/notes/the-best-era-to-be-a-builder"><b>The best era to be a builder</b></a><br/>What building for Microsoft and the Premier League's Inside the Game hackathon taught me about working with AI.</td>
+  </tr>
+  <tr>
+    <td valign="top"><sub>21 OCT 2026</sub></td>
+    <td><a href="https://pim-cabanlit.vercel.app/notes/setting-up-ai-code-review"><b>Setting up AI code review on a GitHub repo</b></a><br/>Every pull request to main now gets an automatic review from Claude. This is the setup, written down so I don't have to work it out twice.</td>
+  </tr>
+  <tr>
+    <td valign="top"><sub>08 OCT 2026</sub></td>
+    <td><a href="https://pim-cabanlit.vercel.app/notes/how-i-automated-a-finance-workflow"><b>How I automated a finance workflow without building an app</b></a><br/>What happened when I turned a recurring financial analysis into a Claude skill.</td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ─────────────────────────────  (05) STACK  ───────────────────────────── -->
 <div id="stack"></div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-stack-dark.svg" />
+  <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-stack-light.svg" width="100%" alt="Stack (05)" />
+</picture>
 
-<h2 align="center">Tech Stack</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/stack-dark.svg" />
+  <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/stack-light.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript. AI: Microsoft Foundry, Agent Framework, Claude, Gemini, MCP. Data and ML: Azure Data Explorer, Event Hubs, CatBoost, Postgres, SQLite. Web: Astro, Next.js, React, FastAPI. Cloud and tools: Azure Container Apps, Firebase, Docker, GitHub Actions, Claude Code." />
+</picture>
 
-<table align="center">
-  <tr>
-    <td align="center"><b>Languages</b></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=py,ts,js&theme=dark" alt="Python, TypeScript, JavaScript" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>AI</b></td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Microsoft%20Foundry-0078D4?style=flat-square&logoColor=white" alt="Microsoft Foundry" />
-      <img src="https://img.shields.io/badge/Claude-CC785C?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-      <img src="https://img.shields.io/badge/MCP-12151C?style=flat-square&logoColor=white" alt="MCP" />
-      <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black" alt="CatBoost" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Web</b></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi&theme=dark" alt="React, Next.js, Node.js, FastAPI" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Cloud & Data</b></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=azure,firebase,postgres,sqlite,docker&theme=dark" alt="Azure, Firebase, Postgres, SQLite, Docker" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Tools</b></td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode&theme=dark" alt="Git, GitHub, GitHub Actions, VS Code" />
-      <img src="https://img.shields.io/badge/Claude%20Code-CC785C?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
-    </td>
-  </tr>
-</table>
+<br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<!-- ──────────────────────────  GITHUB STATS  ────────────────────────── -->
-<div id="stats"></div>
-
-<h2 align="center">GitHub Activity</h2>
+<!-- ────────────────────────────  (06) ACTIVITY  ─────────────────────────── -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-activity-dark.svg" />
+  <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-activity-light.svg" width="100%" alt="Activity (06)" />
+</picture>
 
 <div align="center">
-  <img height="170" src="https://streak-stats.demolab.com/?user=pimcabanlit&theme=tokyonight&hide_border=true&background=12151C&stroke=2BB3A3&ring=F2A93B&fire=F2A93B&currStreakLabel=2BB3A3&sideLabels=F5EFE3&dates=9AA4B5" alt="Contribution streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=pimcabanlit&hide_border=true&background=07080C&stroke=252731&ring=FF5B2E&fire=FF5B2E&currStreakNum=F2EFE7&sideNums=F2EFE7&currStreakLabel=FF5B2E&sideLabels=8F8D86&dates=8F8D86" />
+    <img height="170" src="https://streak-stats.demolab.com/?user=pimcabanlit&hide_border=true&background=F3F0E8&stroke=D2CEC2&ring=D13A0F&fire=D13A0F&currStreakNum=0A0B10&sideNums=0A0B10&currStreakLabel=D13A0F&sideLabels=63646B&dates=63646B" alt="Contribution streak" />
+  </picture>
+  <br/><br/>
+  <!-- The snake is drawn once a day by .github/workflows/snake.yml -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/output/github-snake.svg" alt="Contribution graph being eaten by a snake" />
+  </picture>
 </div>
 
 <br/>
 
-<!-- Activity graph removed 2026-11-29: github-readme-activity-graph.vercel.app returns HTTP 402. -->
+<!-- ───────────────────────────  (07) ELSEWHERE  ─────────────────────────── -->
+<div id="elsewhere"></div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-elsewhere-dark.svg" />
+  <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-elsewhere-light.svg" width="100%" alt="Elsewhere (07)" />
+</picture>
 
-<!-- Snake: appears after .github/workflows/snake.yml has run once (Actions tab → "Generate snake" → Run workflow) -->
-<div align="center">
+<a href="https://www.linkedin.com/in/ephraim-cabanlit-840629212">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/elsewhere-linkedin-dark.svg" />
+    <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/elsewhere-linkedin-light.svg" width="100%" alt="LinkedIn, the formal version" />
   </picture>
-</div>
+</a>
+<a href="https://pim-cabanlit.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/elsewhere-website-dark.svg" />
+    <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/elsewhere-website-light.svg" width="100%" alt="Website: pim-cabanlit.vercel.app" />
+  </picture>
+</a>
 
-<!-- ─────────────────────────────  CONNECT  ──────────────────────────── -->
-<!-- TODO: add your links, then remove this comment wrapper.
-<img src="./assets/divider.svg" width="100%" alt="" />
+<br/>
 
-<h2 align="center">Let's Connect</h2>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://YOUR-SITE"><img src="https://img.shields.io/badge/Website-2BB3A3?style=for-the-badge&logoColor=white" alt="Website" /></a>
-</div>
--->
-
-<!-- ─────────────────────────────  FOOTER  ───────────────────────────── -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2BB3A3,50:4C8DF6,100:F2A93B&height=120&section=footer" width="100%" alt="" />
-
-<p align="center"><sub>Layout inspired by <a href="https://github.com/StephenSook">StephenSook</a>'s profile.</sub></p>
+<p align="center"><sub>Styled after <a href="https://pim-cabanlit.vercel.app">pim-cabanlit.vercel.app</a> · layout idea from <a href="https://github.com/StephenSook">StephenSook</a></sub></p>

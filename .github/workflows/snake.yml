@@ -12,12 +12,13 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      # Colours follow the website: paper (light) and night (dark), with the vermilion accent.
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#0a0b10&color_dots=#e7e3d7,#f2c3b0,#ea9373,#dd6339,#d13a0f
+            dist/github-snake-dark.svg?color_snake=#f2efe7&color_dots=#161821,#4a2a22,#8c3620,#cf4823,#ff5b2e
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
