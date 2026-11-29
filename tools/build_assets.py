@@ -159,7 +159,6 @@ NEWSREADER = MODULES / "@fontsource-variable/newsreader/files/newsreader-latin-o
 PLEX = MODULES / "@fontsource/ibm-plex-mono/files"
 
 DISPLAY = Face(ARCHIVO, wght=800, wdth=62)        # .display: font-stretch 62%, weight 800
-HEADER = Face(ARCHIVO, wght=700, wdth=100)        # the name in the site header
 SERIF = Face(NEWSREADER, wght=350, opsz=28)       # .hero-statement
 SERIF_SMALL = Face(NEWSREADER, wght=400, opsz=14)
 MONO = Face(PLEX / "ibm-plex-mono-latin-400-normal.woff2")
@@ -245,11 +244,14 @@ def orb_points(seed: int = 7):
 ORB = orb_points()
 
 
+HERO_H = 372
+
+
 def hero(t):
-    H = 540
+    H = HERO_H
     pad = 48
     rnd = random.Random(11)
-    cx, cy, R = 905, 182, 104
+    cx, cy, R = 905, 170, 104
 
     dots = {"back": [], "sphere": [], "inner": [], "front": []}
     for x, y, z, kind in ORB:
@@ -275,45 +277,23 @@ def hero(t):
         f'<g>{"".join(dots["front"])}</g>'
     )
 
-    # Header: the name with the accent dot, and the site's title on the right.
-    head_w = HEADER.width("PIM CABANLIT", 22)
-    header = (
-        text(HEADER, "PIM CABANLIT", 22, pad, 62, t["ink"])
-        + f'<circle cx="{num(pad + head_w + 10)}" cy="55" r="4.5" fill="{t["orange"]}"/>'
-        + label("Notebook & portfolio", W - pad, 61, t["muted"], size=14, anchor="end")
-    )
+    # No name in the hero: the profile sidebar already shows it. Only the site's title, top right.
+    header = label("Notebook & portfolio", W - pad, 61, t["muted"], size=14, anchor="end")
 
     statement = (
-        text(SERIF, "I work with data and AI to solve", 31, pad, 148, t["ink"], track=-0.01)
-        + text(SERIF, "problems and build useful things.", 31, pad, 188, t["ink"], track=-0.01)
+        text(SERIF, "I work with data and AI to solve", 34, pad, 118, t["ink"], track=-0.01)
+        + text(SERIF, "problems and build useful things.", 34, pad, 162, t["ink"], track=-0.01)
     )
     award_x = pad
     award = (
-        label("Grand Prize", award_x, 240, t["ink"], size=14)
-        + star(award_x + MONO.width("GRAND PRIZE", 14, LABEL_TRACK) + 17, 235, 7, t["orange"], 2.4)
+        label("Grand Prize", award_x, 222, t["ink"], size=14)
+        + star(award_x + MONO.width("GRAND PRIZE", 14, LABEL_TRACK) + 17, 217, 7, t["orange"], 2.4)
         + label("Inside the Game Hackathon · Microsoft × Premier League",
-                award_x + MONO.width("GRAND PRIZE", 14, LABEL_TRACK) + 34, 240, t["soft"], size=14)
+                award_x + MONO.width("GRAND PRIZE", 14, LABEL_TRACK) + 34, 222, t["soft"], size=14)
     )
 
-    # The name, sized to fill the width, each letter rising into place.
-    size = 100
-    target = W - 2 * pad
-    size *= target / DISPLAY.width("PIM CABANLIT", size, -0.012)
-    base = 462
-    names, xs, _ = DISPLAY.layout("PIM CABANLIT", size, -0.012)
-    cap = DISPLAY.cap * size / DISPLAY.upm
-    letters = []
-    for i, (g, dx) in enumerate(zip(names, xs)):
-        d = DISPLAY.glyph_path(g, size, pad + dx, base)
-        if d:
-            letters.append(f'<path class="ch" style="animation-delay:{0.08 + i * 0.045:.3f}s" d="{d}" fill="{t["ink"]}"/>')
-    name = (
-        f'<clipPath id="mask"><rect x="0" y="{num(base - cap - 12)}" width="{W}" height="{num(cap + 16)}"/></clipPath>'
-        f'<g clip-path="url(#mask)">{"".join(letters)}</g>'
-    )
-
-    foot_y = 516
-    foot = f'<rect x="{pad}" y="486" width="{W - 2 * pad}" height="1" fill="{t["rule"]}"/>'
+    foot_y = H - 24
+    foot = f'<rect x="{pad}" y="{H - 54}" width="{W - 2 * pad}" height="1" fill="{t["rule"]}"/>'
     fx = pad
     for word in ("Data", "AI", "Analytics"):
         foot += label(word, fx, foot_y, t["muted"], size=14)
@@ -323,15 +303,13 @@ def hero(t):
 
     body = (
         f'<rect width="{W}" height="{H}" rx="14" fill="{t["bg"]}"/>'
-        f"{orb}{header}{statement}{award}{name}{foot}"
+        f"{orb}{header}{statement}{award}{foot}"
     )
     style = (
         f".spin{{transform-box:view-box;transform-origin:{cx}px {cy}px;animation:spin 140s linear infinite}}"
         "@keyframes spin{to{transform:rotate(360deg)}}"
         ".tw1{animation:tw 3.2s ease-in-out infinite}.tw2{animation:tw 4.6s 1.3s ease-in-out infinite}"
         "@keyframes tw{50%{opacity:.08}}"
-        f".ch{{animation:rise 1s cubic-bezier(0.16,1,0.3,1) both}}"
-        f"@keyframes rise{{from{{transform:translateY({num(cap + 20)}px)}}to{{transform:none}}}}"
         ".nudge{animation:nudge 1.8s cubic-bezier(0.76,0,0.24,1) infinite}"
         "@keyframes nudge{50%{transform:translateY(4px)}}"
     )
@@ -531,7 +509,7 @@ def elsewhere(name: str, note: str, last: bool = False):
 
 def main() -> None:
     OUT.mkdir(exist_ok=True)
-    write("hero", 540, hero, "Pim Cabanlit. I work with data and AI to solve problems and build useful things.")
+    write("hero", HERO_H, hero, "I work with data and AI to solve problems and build useful things.")
     write("band", 116, band, "Things I’m building, things I’m learning, ideas I’m still figuring out")
     heads = [
         ("about", "About", "(01)", None),

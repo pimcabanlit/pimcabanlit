@@ -7,7 +7,7 @@
 <a href="https://pim-cabanlit.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/hero-dark.svg" />
-    <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/hero-light.svg" width="100%" alt="Pim Cabanlit. I work with data and AI to solve problems and build useful things. Grand Prize, Inside the Game Hackathon, Microsoft × Premier League." />
+    <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/hero-light.svg" width="100%" alt="I work with data and AI to solve problems and build useful things. Grand Prize, Inside the Game Hackathon, Microsoft × Premier League." />
   </picture>
 </a>
 
