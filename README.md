@@ -61,11 +61,6 @@ A multi-agent system on Azure that turns football match events into audited, per
   <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/pitch-ledger-flow-light.svg" width="100%" alt="How Pitch Ledger works: match events, stats engine, Explainer agent, Auditor agent, producer, ledger. The Auditor sends a draft back when a figure is wrong." />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/pitch-ledger-numbers-dark.svg" />
-  <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/pitch-ledger-numbers-light.svg" width="100%" alt="In the demo match: 54 moments flagged, 17 aired after audit and producer approval, about US$0.07 of model cost for the whole match, and 1 of 1 planted false stats caught by the Auditor." />
-</picture>
-
 - **Synthetic matches** between six fictional clubs, with 1 Hz tracking for all 22 players, and planted scenarios (a late collapse, a switch to a high press) so I know in advance what the system *should* notice.
 - **Five agents** on Microsoft Agent Framework and Foundry. They get numbers from read-only stats tools over MCP, never from memory, and write for five audience modes in English, Spanish and Filipino.
 - **The insight ledger** stores every insight, audit, approval and overlay as a record.
@@ -151,10 +146,61 @@ A multi-agent system on Azure that turns football match events into audited, per
   <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/head-stack-light.svg" width="100%" alt="Stack (05)" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/stack-dark.svg" />
-  <img src="https://raw.githubusercontent.com/pimcabanlit/pimcabanlit/main/assets/stack-light.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript. AI: Microsoft Foundry, Agent Framework, Claude, Gemini, MCP. Data and ML: Azure Data Explorer, Event Hubs, CatBoost, Postgres, SQLite. Web: Astro, Next.js, React, FastAPI. Cloud and tools: Azure Container Apps, Firebase, Docker, GitHub Actions, Claude Code." />
-</picture>
+<!-- Icons from skillicons.dev, light or dark to match the viewer's theme; badges from shields.io. -->
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="22%"><b>AI / ML</b></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Microsoft%20Foundry-0078D4?style=flat-square&logoColor=white" alt="Microsoft Foundry" />
+      <img src="https://img.shields.io/badge/Agent%20Framework-5C2D91?style=flat-square&logoColor=white" alt="Microsoft Agent Framework" />
+      <img src="https://img.shields.io/badge/Claude-CC785C?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
+      <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black" alt="CatBoost" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Languages</b></td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=py,ts,js&theme=light" alt="Python, TypeScript, JavaScript" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Web</b></td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=astro,nextjs,react,nodejs,fastapi&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=astro,nextjs,react,nodejs,fastapi&theme=light" alt="Astro, Next.js, React, Node.js, FastAPI" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Data / Cloud</b></td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=azure,firebase,postgres,sqlite,docker&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=azure,firebase,postgres,sqlite,docker&theme=light" alt="Azure, Firebase, Postgres, SQLite, Docker" />
+      </picture>
+      <br/>
+      <img src="https://img.shields.io/badge/Azure%20Data%20Explorer-0078D4?style=flat-square&logoColor=white" alt="Azure Data Explorer" />
+      <img src="https://img.shields.io/badge/Event%20Hubs-0078D4?style=flat-square&logoColor=white" alt="Azure Event Hubs" />
+      <img src="https://img.shields.io/badge/Container%20Apps-0078D4?style=flat-square&logoColor=white" alt="Azure Container Apps" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,vscode&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode&theme=light" alt="Git, GitHub, GitHub Actions, VS Code" />
+      </picture>
+      <img src="https://img.shields.io/badge/Claude%20Code-CC785C?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 

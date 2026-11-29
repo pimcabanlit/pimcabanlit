@@ -440,53 +440,6 @@ def pitch_flow(t):
     return body, style
 
 
-def pitch_numbers(t):
-    H = 176
-    cols = [
-        ("54", ("Moments flagged", "in the demo match")),
-        ("17", ("Aired after audit", "and producer approval")),
-        ("~$0.07", ("Model cost for", "the whole match")),
-        ("1/1", ("Planted false stat", "caught by the Auditor")),
-    ]
-    cw = W / 4
-    body = f'<rect width="{W}" height="1" fill="{t["rule"]}"/><rect y="{H - 1}" width="{W}" height="1" fill="{t["rule"]}"/>'
-    for i, (n, (l1, l2)) in enumerate(cols):
-        x = i * cw + (0 if i == 0 else 28)
-        if i:
-            body += f'<rect x="{num(i * cw)}" y="22" width="1" height="{H - 44}" fill="{t["rule"]}"/>'
-        body += text(DISPLAY, n, 88, x, 104, t["ink"], track=-0.012)
-        body += label(l1, x, 136, t["muted"], size=14)
-        body += label(l2, x, 156, t["muted"], size=14)
-    return body, ""
-
-
-# --------------------------------------------------------------------------- stack
-
-STACK = [
-    ("Languages", "Python · TypeScript · JavaScript"),
-    ("AI", "Microsoft Foundry · Agent Framework · Claude · Gemini · MCP"),
-    ("Data & ML", "Azure Data Explorer · Event Hubs · CatBoost · Postgres · SQLite"),
-    ("Web", "Astro · Next.js · React · FastAPI"),
-    ("Cloud & tools", "Azure Container Apps · Firebase · Docker · GitHub Actions · Claude Code"),
-]
-
-
-def stack(t):
-    row = 58
-    H = row * len(STACK) + 1
-    body = ""
-    for i, (k, v) in enumerate(STACK):
-        y = i * row
-        body += f'<rect y="{y}" width="{W}" height="1" fill="{t["rule"]}"/>'
-        body += label(k, 0, y + 36, t["muted"], size=15)
-        size = 23
-        while SERIF.width(v, size) > W - 260:
-            size -= 0.5
-        body += text(SERIF, v, size, 240, y + 38, t["ink"], track=-0.005)
-    body += f'<rect y="{H - 1}" width="{W}" height="1" fill="{t["rule"]}"/>'
-    return body, ""
-
-
 # --------------------------------------------------------------------------- elsewhere
 
 def elsewhere(name: str, note: str, last: bool = False):
@@ -524,9 +477,6 @@ def main() -> None:
         write(f"head-{slug}", 150, section_head(title, n, more), title)
     write("pitch-ledger-flow", 300, pitch_flow,
           "How Pitch Ledger works: match events, stats engine, Explainer agent, Auditor agent, producer, ledger")
-    write("pitch-ledger-numbers", 176, pitch_numbers,
-          "54 moments flagged, 17 aired after audit and approval, about 7 US cents of model cost, 1 of 1 planted false stats caught")
-    write("stack", 58 * len(STACK) + 1, stack, "Stack")
     write("elsewhere-linkedin", 132, elsewhere("LinkedIn", "The formal version"), "LinkedIn")
     write("elsewhere-website", 132, elsewhere("Website", "pim-cabanlit.vercel.app", last=True), "Website")
 
